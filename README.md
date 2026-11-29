@@ -17,9 +17,9 @@ Auto-updated README con stats reales y quote diaria.
 ## 💬 Quote del día
 
 <!-- QUOTE:START -->
-> *"High thoughts must have high language."*
+> *"My definition of success is control."*
 >
-> — **Aristophanes**
+> — **Kenneth Branagh**
 <!-- QUOTE:END -->
 
 ---
@@ -37,5 +37,5 @@ Auto-updated README con stats reales y quote diaria.
 ---
 
 <!-- UPDATED:START -->
-Last update: **2026-11-28 21:25 UTC**
+Last update: **2026-11-29 02:21 UTC**
 <!-- UPDATED:END -->
