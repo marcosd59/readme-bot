@@ -17,9 +17,9 @@ Auto-updated README con stats reales y quote diaria.
 ## 💬 Quote del día
 
 <!-- QUOTE:START -->
-> *"My definition of success is control."*
+> *"One never does wrong by doing right."*
 >
-> — **Kenneth Branagh**
+> — **Norman Vincent Peale**
 <!-- QUOTE:END -->
 
 ---
@@ -37,5 +37,5 @@ Auto-updated README con stats reales y quote diaria.
 ---
 
 <!-- UPDATED:START -->
-Last update: **2026-11-29 23:04 UTC**
+Last update: **2026-11-30 02:46 UTC**
 <!-- UPDATED:END -->
