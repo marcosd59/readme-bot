@@ -17,9 +17,9 @@ Auto-updated README con stats reales y quote diaria.
 ## 💬 Quote del día
 
 <!-- QUOTE:START -->
-> *"One never does wrong by doing right."*
+> *"He who knows how to wait need make no concessions."*
 >
-> — **Norman Vincent Peale**
+> — **Sigmund Freud**
 <!-- QUOTE:END -->
 
 ---
@@ -37,5 +37,5 @@ Auto-updated README con stats reales y quote diaria.
 ---
 
 <!-- UPDATED:START -->
-Last update: **2026-11-30 02:53 UTC**
+Last update: **2026-12-01 04:13 UTC**
 <!-- UPDATED:END -->
