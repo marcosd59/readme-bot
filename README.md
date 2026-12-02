@@ -17,9 +17,9 @@ Auto-updated README con stats reales y quote diaria.
 ## 💬 Quote del día
 
 <!-- QUOTE:START -->
-> *"He who knows how to wait need make no concessions."*
+> *"Absurdity is the ecstasy of intellectualism."*
 >
-> — **Sigmund Freud**
+> — **Criss Jami**
 <!-- QUOTE:END -->
 
 ---
@@ -37,5 +37,5 @@ Auto-updated README con stats reales y quote diaria.
 ---
 
 <!-- UPDATED:START -->
-Last update: **2026-12-01 07:43 UTC**
+Last update: **2026-12-02 06:57 UTC**
 <!-- UPDATED:END -->
