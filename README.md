@@ -17,9 +17,9 @@ Auto-updated README con stats reales y quote diaria.
 ## 💬 Quote del día
 
 <!-- QUOTE:START -->
-> *"Absurdity is the ecstasy of intellectualism."*
+> *"The greatest value of a picture is when it forces us to notice what we never expected to see."*
 >
-> — **Criss Jami**
+> — **John Tukey**
 <!-- QUOTE:END -->
 
 ---
@@ -37,5 +37,5 @@ Auto-updated README con stats reales y quote diaria.
 ---
 
 <!-- UPDATED:START -->
-Last update: **2026-12-02 12:02 UTC**
+Last update: **2026-12-03 11:40 UTC**
 <!-- UPDATED:END -->
