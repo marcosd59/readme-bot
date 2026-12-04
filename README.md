@@ -17,9 +17,9 @@ Auto-updated README con stats reales y quote diaria.
 ## 💬 Quote del día
 
 <!-- QUOTE:START -->
-> *"The greatest value of a picture is when it forces us to notice what we never expected to see."*
+> *"He who loses wealth loses much; he who loses a friend loses more; but he that loses his courage loses all."*
 >
-> — **John Tukey**
+> — **Miguel de Cervantes**
 <!-- QUOTE:END -->
 
 ---
@@ -37,5 +37,5 @@ Auto-updated README con stats reales y quote diaria.
 ---
 
 <!-- UPDATED:START -->
-Last update: **2026-12-03 21:11 UTC**
+Last update: **2026-12-04 10:42 UTC**
 <!-- UPDATED:END -->
