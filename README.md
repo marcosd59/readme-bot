@@ -17,9 +17,9 @@ Auto-updated README con stats reales y quote diaria.
 ## 💬 Quote del día
 
 <!-- QUOTE:START -->
-> *"He who loses wealth loses much; he who loses a friend loses more; but he that loses his courage loses all."*
+> *"From morning till night, we should never rely on a single thing."*
 >
-> — **Miguel de Cervantes**
+> — **Huang Po**
 <!-- QUOTE:END -->
 
 ---
@@ -37,5 +37,5 @@ Auto-updated README con stats reales y quote diaria.
 ---
 
 <!-- UPDATED:START -->
-Last update: **2026-12-04 23:51 UTC**
+Last update: **2026-12-05 02:57 UTC**
 <!-- UPDATED:END -->
