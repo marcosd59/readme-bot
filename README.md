@@ -17,9 +17,9 @@ Auto-updated README con stats reales y quote diaria.
 ## 💬 Quote del día
 
 <!-- QUOTE:START -->
-> *"From morning till night, we should never rely on a single thing."*
+> *"A leader leads by example, not by force."*
 >
-> — **Huang Po**
+> — **Sun Tzu**
 <!-- QUOTE:END -->
 
 ---
@@ -37,5 +37,5 @@ Auto-updated README con stats reales y quote diaria.
 ---
 
 <!-- UPDATED:START -->
-Last update: **2026-12-05 23:03 UTC**
+Last update: **2026-12-06 02:28 UTC**
 <!-- UPDATED:END -->
