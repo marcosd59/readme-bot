@@ -17,7 +17,9 @@ Auto-updated README con stats reales y quote diaria.
 ## 💬 Quote del día
 
 <!-- QUOTE:START -->
-> Quote unavailable today.
+> *"A leader leads by example, not by force."*
+>
+> — **Sun Tzu**
 <!-- QUOTE:END -->
 
 ---
@@ -35,5 +37,5 @@ Auto-updated README con stats reales y quote diaria.
 ---
 
 <!-- UPDATED:START -->
-Last update: **2026-12-06 17:57 UTC**
+Last update: **2026-12-06 21:29 UTC**
 <!-- UPDATED:END -->
