@@ -17,7 +17,9 @@ Auto-updated README con stats reales y quote diaria.
 ## 💬 Quote del día
 
 <!-- QUOTE:START -->
-> Quote unavailable today.
+> *"The salvation of the world lies in the human heart."*
+>
+> — **Vaclav Havel**
 <!-- QUOTE:END -->
 
 ---
@@ -35,5 +37,5 @@ Auto-updated README con stats reales y quote diaria.
 ---
 
 <!-- UPDATED:START -->
-Last update: **2026-12-07 02:42 UTC**
+Last update: **2026-12-07 02:44 UTC**
 <!-- UPDATED:END -->
