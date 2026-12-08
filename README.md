@@ -17,7 +17,9 @@ Auto-updated README con stats reales y quote diaria.
 ## 💬 Quote del día
 
 <!-- QUOTE:START -->
-> Quote unavailable today.
+> *"Success is not the result of making money; making money is the result of success - and success is in direct proportion to our service."*
+>
+> — **Earl Nightingale**
 <!-- QUOTE:END -->
 
 ---
@@ -35,5 +37,5 @@ Auto-updated README con stats reales y quote diaria.
 ---
 
 <!-- UPDATED:START -->
-Last update: **2026-12-08 07:11 UTC**
+Last update: **2026-12-08 21:24 UTC**
 <!-- UPDATED:END -->
