@@ -17,7 +17,9 @@ Auto-updated README con stats reales y quote diaria.
 ## 💬 Quote del día
 
 <!-- QUOTE:START -->
-> Quote unavailable today.
+> *"Stop wasting time defending your problems and work on addressing them instead."*
+>
+> — **Celestine Chua**
 <!-- QUOTE:END -->
 
 ---
@@ -35,5 +37,5 @@ Auto-updated README con stats reales y quote diaria.
 ---
 
 <!-- UPDATED:START -->
-Last update: **2026-12-08 21:26 UTC**
+Last update: **2026-12-09 05:56 UTC**
 <!-- UPDATED:END -->
