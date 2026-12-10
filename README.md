@@ -17,7 +17,9 @@ Auto-updated README con stats reales y quote diaria.
 ## 💬 Quote del día
 
 <!-- QUOTE:START -->
-> Quote unavailable today.
+> *"It's much better to do good in a way that no one knows anything about it."*
+>
+> — **Leo Tolstoy**
 <!-- QUOTE:END -->
 
 ---
@@ -35,5 +37,5 @@ Auto-updated README con stats reales y quote diaria.
 ---
 
 <!-- UPDATED:START -->
-Last update: **2026-12-10 00:12 UTC**
+Last update: **2026-12-10 04:36 UTC**
 <!-- UPDATED:END -->
