@@ -17,9 +17,9 @@ Auto-updated README con stats reales y quote diaria.
 ## 💬 Quote del día
 
 <!-- QUOTE:START -->
-> *"It's much better to do good in a way that no one knows anything about it."*
+> *"Nothing is really work unless you would rather be doing something else."*
 >
-> — **Leo Tolstoy**
+> — **James Matthew Barrie**
 <!-- QUOTE:END -->
 
 ---
@@ -37,5 +37,5 @@ Auto-updated README con stats reales y quote diaria.
 ---
 
 <!-- UPDATED:START -->
-Last update: **2026-12-10 06:44 UTC**
+Last update: **2026-12-11 06:48 UTC**
 <!-- UPDATED:END -->
