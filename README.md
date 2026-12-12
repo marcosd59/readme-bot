@@ -17,9 +17,9 @@ Auto-updated README con stats reales y quote diaria.
 ## 💬 Quote del día
 
 <!-- QUOTE:START -->
-> *"Nothing is really work unless you would rather be doing something else."*
+> *"If you want to be happy, set a goal that commands your thoughts, liberates your energy, and inspires your hopes."*
 >
-> — **James Matthew Barrie**
+> — **Andrew Carnegie**
 <!-- QUOTE:END -->
 
 ---
@@ -37,5 +37,5 @@ Auto-updated README con stats reales y quote diaria.
 ---
 
 <!-- UPDATED:START -->
-Last update: **2026-12-11 06:53 UTC**
+Last update: **2026-12-12 08:40 UTC**
 <!-- UPDATED:END -->
