@@ -17,7 +17,9 @@ Auto-updated README con stats reales y quote diaria.
 ## 💬 Quote del día
 
 <!-- QUOTE:START -->
-> Quote unavailable today.
+> *"If you want to be happy, set a goal that commands your thoughts, liberates your energy, and inspires your hopes."*
+>
+> — **Andrew Carnegie**
 <!-- QUOTE:END -->
 
 ---
@@ -35,5 +37,5 @@ Auto-updated README con stats reales y quote diaria.
 ---
 
 <!-- UPDATED:START -->
-Last update: **2026-12-12 11:15 UTC**
+Last update: **2026-12-12 11:17 UTC**
 <!-- UPDATED:END -->
