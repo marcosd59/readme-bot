@@ -17,9 +17,9 @@ Auto-updated README con stats reales y quote diaria.
 ## 💬 Quote del día
 
 <!-- QUOTE:START -->
-> *"If you want to be happy, set a goal that commands your thoughts, liberates your energy, and inspires your hopes."*
+> *"To become what you are not, behave as you do not."*
 >
-> — **Andrew Carnegie**
+> — **T.S. Eliot**
 <!-- QUOTE:END -->
 
 ---
@@ -37,5 +37,5 @@ Auto-updated README con stats reales y quote diaria.
 ---
 
 <!-- UPDATED:START -->
-Last update: **2026-12-12 11:20 UTC**
+Last update: **2026-12-13 01:13 UTC**
 <!-- UPDATED:END -->
