@@ -17,9 +17,9 @@ Auto-updated README con stats reales y quote diaria.
 ## 💬 Quote del día
 
 <!-- QUOTE:START -->
-> *"To become what you are not, behave as you do not."*
+> *"A goal is a dream with a deadline."*
 >
-> — **T.S. Eliot**
+> — **Napoleon Hill**
 <!-- QUOTE:END -->
 
 ---
@@ -37,5 +37,5 @@ Auto-updated README con stats reales y quote diaria.
 ---
 
 <!-- UPDATED:START -->
-Last update: **2026-12-13 09:10 UTC**
+Last update: **2026-12-14 04:36 UTC**
 <!-- UPDATED:END -->
