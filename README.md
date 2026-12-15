@@ -17,9 +17,9 @@ Auto-updated README con stats reales y quote diaria.
 ## 💬 Quote del día
 
 <!-- QUOTE:START -->
-> *"A goal is a dream with a deadline."*
+> *"You are not only responsible for what you say, but also for what you do not say."*
 >
-> — **Napoleon Hill**
+> — **Martin Luther**
 <!-- QUOTE:END -->
 
 ---
@@ -37,5 +37,5 @@ Auto-updated README con stats reales y quote diaria.
 ---
 
 <!-- UPDATED:START -->
-Last update: **2026-12-14 09:34 UTC**
+Last update: **2026-12-15 06:42 UTC**
 <!-- UPDATED:END -->
