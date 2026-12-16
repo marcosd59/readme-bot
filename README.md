@@ -17,9 +17,9 @@ Auto-updated README con stats reales y quote diaria.
 ## 💬 Quote del día
 
 <!-- QUOTE:START -->
-> *"You are not only responsible for what you say, but also for what you do not say."*
+> *"A dream you dream alone is only a dream. A dream you dream together is reality."*
 >
-> — **Martin Luther**
+> — **Yoko Ono**
 <!-- QUOTE:END -->
 
 ---
@@ -37,5 +37,5 @@ Auto-updated README con stats reales y quote diaria.
 ---
 
 <!-- UPDATED:START -->
-Last update: **2026-12-15 15:30 UTC**
+Last update: **2026-12-16 04:21 UTC**
 <!-- UPDATED:END -->
