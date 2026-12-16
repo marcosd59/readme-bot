@@ -17,7 +17,9 @@ Auto-updated README con stats reales y quote diaria.
 ## 💬 Quote del día
 
 <!-- QUOTE:START -->
-> Quote unavailable today.
+> *"A dream you dream alone is only a dream. A dream you dream together is reality."*
+>
+> — **Yoko Ono**
 <!-- QUOTE:END -->
 
 ---
@@ -35,5 +37,5 @@ Auto-updated README con stats reales y quote diaria.
 ---
 
 <!-- UPDATED:START -->
-Last update: **2026-12-16 09:33 UTC**
+Last update: **2026-12-16 09:36 UTC**
 <!-- UPDATED:END -->
