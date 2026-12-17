@@ -17,9 +17,7 @@ Auto-updated README con stats reales y quote diaria.
 ## 💬 Quote del día
 
 <!-- QUOTE:START -->
-> *"Life is much like going to the gym. The most painful part is deciding to go. Once you get past that, it's easy."*
->
-> — **Robert Kiyosaki**
+> Quote unavailable today.
 <!-- QUOTE:END -->
 
 ---
@@ -37,5 +35,5 @@ Auto-updated README con stats reales y quote diaria.
 ---
 
 <!-- UPDATED:START -->
-Last update: **2026-12-17 15:51 UTC**
+Last update: **2026-12-17 15:53 UTC**
 <!-- UPDATED:END -->
