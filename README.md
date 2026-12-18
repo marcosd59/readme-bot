@@ -17,9 +17,7 @@ Auto-updated README con stats reales y quote diaria.
 ## 💬 Quote del día
 
 <!-- QUOTE:START -->
-> *"Start the day with love, spend the day with love, fill the day with love and end the day with love."*
->
-> — **Sathya Sai Baba**
+> Quote unavailable today.
 <!-- QUOTE:END -->
 
 ---
@@ -37,5 +35,5 @@ Auto-updated README con stats reales y quote diaria.
 ---
 
 <!-- UPDATED:START -->
-Last update: **2026-12-18 15:49 UTC**
+Last update: **2026-12-18 15:51 UTC**
 <!-- UPDATED:END -->
