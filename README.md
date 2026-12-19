@@ -17,9 +17,9 @@ Auto-updated README con stats reales y quote diaria.
 ## 💬 Quote del día
 
 <!-- QUOTE:START -->
-> *"Start the day with love, spend the day with love, fill the day with love and end the day with love."*
+> *"Others have seen what is and asked why. I have seen what could be and asked why not"*
 >
-> — **Sathya Sai Baba**
+> — **Pablo Picasso**
 <!-- QUOTE:END -->
 
 ---
@@ -37,5 +37,5 @@ Auto-updated README con stats reales y quote diaria.
 ---
 
 <!-- UPDATED:START -->
-Last update: **2026-12-18 18:23 UTC**
+Last update: **2026-12-19 20:10 UTC**
 <!-- UPDATED:END -->
