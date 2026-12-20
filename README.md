@@ -17,9 +17,9 @@ Auto-updated README con stats reales y quote diaria.
 ## 💬 Quote del día
 
 <!-- QUOTE:START -->
-> *"Others have seen what is and asked why. I have seen what could be and asked why not"*
+> *"Health is the greatest of all possessions."*
 >
-> — **Pablo Picasso**
+> — **Jonathan Swift**
 <!-- QUOTE:END -->
 
 ---
@@ -37,5 +37,5 @@ Auto-updated README con stats reales y quote diaria.
 ---
 
 <!-- UPDATED:START -->
-Last update: **2026-12-20 00:00 UTC**
+Last update: **2026-12-20 15:16 UTC**
 <!-- UPDATED:END -->
