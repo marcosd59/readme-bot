@@ -17,7 +17,9 @@ Auto-updated README con stats reales y quote diaria.
 ## 💬 Quote del día
 
 <!-- QUOTE:START -->
-> Quote unavailable today.
+> *"We ourselves feel that what we are doing is just a drop in the ocean. But the ocean would be less because of that missing drop."*
+>
+> — **Mother Teresa**
 <!-- QUOTE:END -->
 
 ---
@@ -35,5 +37,5 @@ Auto-updated README con stats reales y quote diaria.
 ---
 
 <!-- UPDATED:START -->
-Last update: **2026-12-21 19:07 UTC**
+Last update: **2026-12-21 19:10 UTC**
 <!-- UPDATED:END -->
