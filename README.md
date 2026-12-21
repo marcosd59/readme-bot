@@ -17,9 +17,9 @@ Auto-updated README con stats reales y quote diaria.
 ## 💬 Quote del día
 
 <!-- QUOTE:START -->
-> *"Health is the greatest of all possessions."*
+> *"We ourselves feel that what we are doing is just a drop in the ocean. But the ocean would be less because of that missing drop."*
 >
-> — **Jonathan Swift**
+> — **Mother Teresa**
 <!-- QUOTE:END -->
 
 ---
@@ -37,5 +37,5 @@ Auto-updated README con stats reales y quote diaria.
 ---
 
 <!-- UPDATED:START -->
-Last update: **2026-12-20 20:31 UTC**
+Last update: **2026-12-21 00:31 UTC**
 <!-- UPDATED:END -->
