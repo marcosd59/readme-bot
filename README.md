@@ -17,9 +17,9 @@ Auto-updated README con stats reales y quote diaria.
 ## 💬 Quote del día
 
 <!-- QUOTE:START -->
-> *"We ourselves feel that what we are doing is just a drop in the ocean. But the ocean would be less because of that missing drop."*
+> *"Facts are the enemy of truth."*
 >
-> — **Mother Teresa**
+> — **Miguel de Cervantes**
 <!-- QUOTE:END -->
 
 ---
@@ -37,5 +37,5 @@ Auto-updated README con stats reales y quote diaria.
 ---
 
 <!-- UPDATED:START -->
-Last update: **2026-12-21 21:51 UTC**
+Last update: **2026-12-22 02:45 UTC**
 <!-- UPDATED:END -->
