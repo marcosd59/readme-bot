@@ -17,7 +17,9 @@ Auto-updated README con stats reales y quote diaria.
 ## 💬 Quote del día
 
 <!-- QUOTE:START -->
-> Quote unavailable today.
+> *"Facts are the enemy of truth."*
+>
+> — **Miguel de Cervantes**
 <!-- QUOTE:END -->
 
 ---
@@ -35,5 +37,5 @@ Auto-updated README con stats reales y quote diaria.
 ---
 
 <!-- UPDATED:START -->
-Last update: **2026-12-22 16:51 UTC**
+Last update: **2026-12-22 20:01 UTC**
 <!-- UPDATED:END -->
