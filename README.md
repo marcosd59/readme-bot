@@ -17,7 +17,9 @@ Auto-updated README con stats reales y quote diaria.
 ## 💬 Quote del día
 
 <!-- QUOTE:START -->
-> Quote unavailable today.
+> *"You are not only responsible for what you say, but also for what you do not say."*
+>
+> — **Martin Luther**
 <!-- QUOTE:END -->
 
 ---
@@ -35,5 +37,5 @@ Auto-updated README con stats reales y quote diaria.
 ---
 
 <!-- UPDATED:START -->
-Last update: **2026-12-23 16:40 UTC**
+Last update: **2026-12-23 16:41 UTC**
 <!-- UPDATED:END -->
