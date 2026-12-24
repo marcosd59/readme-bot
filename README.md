@@ -17,9 +17,9 @@ Auto-updated README con stats reales y quote diaria.
 ## 💬 Quote del día
 
 <!-- QUOTE:START -->
-> *"You are not only responsible for what you say, but also for what you do not say."*
+> *"In a world of change, the learners shall inherit the earth, while the learned shall find themselves perfectly suited for a world that no longer exists."*
 >
-> — **Martin Luther**
+> — **Eric Hoffer**
 <!-- QUOTE:END -->
 
 ---
@@ -37,5 +37,5 @@ Auto-updated README con stats reales y quote diaria.
 ---
 
 <!-- UPDATED:START -->
-Last update: **2026-12-23 21:58 UTC**
+Last update: **2026-12-24 01:36 UTC**
 <!-- UPDATED:END -->
