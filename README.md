@@ -17,9 +17,9 @@ Auto-updated README con stats reales y quote diaria.
 ## 💬 Quote del día
 
 <!-- QUOTE:START -->
-> *"In a world of change, the learners shall inherit the earth, while the learned shall find themselves perfectly suited for a world that no longer exists."*
+> *"Change is hardest at the beginning, messiest in the middle and best at the end."*
 >
-> — **Eric Hoffer**
+> — **Robin Sharma**
 <!-- QUOTE:END -->
 
 ---
@@ -37,5 +37,5 @@ Auto-updated README con stats reales y quote diaria.
 ---
 
 <!-- UPDATED:START -->
-Last update: **2026-12-24 21:55 UTC**
+Last update: **2026-12-25 01:29 UTC**
 <!-- UPDATED:END -->
