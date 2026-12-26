@@ -17,9 +17,9 @@ Auto-updated README con stats reales y quote diaria.
 ## 💬 Quote del día
 
 <!-- QUOTE:START -->
-> *"Change is hardest at the beginning, messiest in the middle and best at the end."*
+> *"Preoccupied with a single leaf you won't see the tree."*
 >
-> — **Robin Sharma**
+> — **Unknown**
 <!-- QUOTE:END -->
 
 ---
@@ -37,5 +37,5 @@ Auto-updated README con stats reales y quote diaria.
 ---
 
 <!-- UPDATED:START -->
-Last update: **2026-12-25 22:01 UTC**
+Last update: **2026-12-26 01:25 UTC**
 <!-- UPDATED:END -->
