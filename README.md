@@ -17,9 +17,9 @@ Auto-updated README con stats reales y quote diaria.
 ## 💬 Quote del día
 
 <!-- QUOTE:START -->
-> *"Preoccupied with a single leaf you won't see the tree."*
+> *"It's your life-but only if you make it so."*
 >
-> — **Unknown**
+> — **Eleanor Roosevelt**
 <!-- QUOTE:END -->
 
 ---
@@ -37,5 +37,5 @@ Auto-updated README con stats reales y quote diaria.
 ---
 
 <!-- UPDATED:START -->
-Last update: **2026-12-26 20:52 UTC**
+Last update: **2026-12-27 00:57 UTC**
 <!-- UPDATED:END -->
