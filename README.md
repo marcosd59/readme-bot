@@ -17,9 +17,9 @@ Auto-updated README con stats reales y quote diaria.
 ## 💬 Quote del día
 
 <!-- QUOTE:START -->
-> *"It's your life-but only if you make it so."*
+> *"It is the power of thought that gives man power over nature."*
 >
-> — **Eleanor Roosevelt**
+> — **Hans Christian Andersen**
 <!-- QUOTE:END -->
 
 ---
@@ -37,5 +37,5 @@ Auto-updated README con stats reales y quote diaria.
 ---
 
 <!-- UPDATED:START -->
-Last update: **2026-12-27 21:21 UTC**
+Last update: **2026-12-28 01:23 UTC**
 <!-- UPDATED:END -->
