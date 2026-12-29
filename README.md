@@ -17,9 +17,9 @@ Auto-updated README con stats reales y quote diaria.
 ## 💬 Quote del día
 
 <!-- QUOTE:START -->
-> *"It is the power of thought that gives man power over nature."*
+> *"The difference between winning and losing is most often not quitting."*
 >
-> — **Hans Christian Andersen**
+> — **Walt Disney**
 <!-- QUOTE:END -->
 
 ---
@@ -37,5 +37,5 @@ Auto-updated README con stats reales y quote diaria.
 ---
 
 <!-- UPDATED:START -->
-Last update: **2026-12-28 20:04 UTC**
+Last update: **2026-12-29 00:56 UTC**
 <!-- UPDATED:END -->
