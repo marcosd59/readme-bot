@@ -17,9 +17,9 @@ Auto-updated README con stats reales y quote diaria.
 ## 💬 Quote del día
 
 <!-- QUOTE:START -->
-> *"The difference between winning and losing is most often not quitting."*
+> *"Failure is feedback. Learn from it and move on."*
 >
-> — **Walt Disney**
+> — **Jack Butcher**
 <!-- QUOTE:END -->
 
 ---
@@ -37,5 +37,5 @@ Auto-updated README con stats reales y quote diaria.
 ---
 
 <!-- UPDATED:START -->
-Last update: **2026-12-29 22:45 UTC**
+Last update: **2026-12-30 01:58 UTC**
 <!-- UPDATED:END -->
