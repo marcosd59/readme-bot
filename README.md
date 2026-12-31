@@ -17,9 +17,9 @@ Auto-updated README con stats reales y quote diaria.
 ## 💬 Quote del día
 
 <!-- QUOTE:START -->
-> *"Failure is feedback. Learn from it and move on."*
+> *"If the grass is greener on the other side, maybe that's because you're not taking good care of your grass."*
 >
-> — **Jack Butcher**
+> — **Unknown**
 <!-- QUOTE:END -->
 
 ---
@@ -37,5 +37,5 @@ Auto-updated README con stats reales y quote diaria.
 ---
 
 <!-- UPDATED:START -->
-Last update: **2026-12-30 22:45 UTC**
+Last update: **2026-12-31 01:46 UTC**
 <!-- UPDATED:END -->
