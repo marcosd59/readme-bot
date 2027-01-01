@@ -17,9 +17,9 @@ Auto-updated README con stats reales y quote diaria.
 ## 💬 Quote del día
 
 <!-- QUOTE:START -->
-> *"If the grass is greener on the other side, maybe that's because you're not taking good care of your grass."*
+> *"Most people achieved their greatest success one step beyond what looked like their greatest failure."*
 >
-> — **Unknown**
+> — **Brian Tracy**
 <!-- QUOTE:END -->
 
 ---
@@ -37,5 +37,5 @@ Auto-updated README con stats reales y quote diaria.
 ---
 
 <!-- UPDATED:START -->
-Last update: **2026-12-31 22:37 UTC**
+Last update: **2027-01-01 17:29 UTC**
 <!-- UPDATED:END -->
